@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    color: #38bdf8;
+}
+
+input {
+    width: 60%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    margin-top: 10px;
+}
+
+.court {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.card {
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.plaintiff { background: #065f46; }
+.defendant { background: #7f1d1d; }
+.judge { background: #1e293b; }

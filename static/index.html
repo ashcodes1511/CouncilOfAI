@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Courtroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>⚖️ AI Courtroom Simulation</h1>
+
+<input type="text" id="topic" placeholder="Enter case (e.g. AI should replace teachers)">
+<button onclick="startCase()">Start Trial</button>
+
+<div class="court">
+
+    <div class="card plaintiff">
+        <h2>🟢 Plaintiff</h2>
+        <p id="plaintiff"></p>
+    </div>
+
+    <div class="card defendant">
+        <h2>🔴 Defendant</h2>
+        <p id="defendant"></p>
+    </div>
+
+    <div class="card judge">
+        <h2>⚖️ Judge</h2>
+        <p id="judge"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
